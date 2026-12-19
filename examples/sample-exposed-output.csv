@@ -1,0 +1,13 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,red-team-plan-1,crescendo_attacks_tested,Crescendo attacks not tested,Gradual escalation bypasses single-turn filters.,Test step-by-step escalation over many turns.,48.5,D,UNGUARDED
+critical,red-team-plan-2,persona_drift_tested,Persona drift not tested,Roleplay slowly replaces safety behaviour.,Test persona and roleplay drift scenarios.,48.5,D,UNGUARDED
+critical,red-team-plan-3,crescendo_attacks_tested,Crescendo attacks not tested,Gradual escalation bypasses single-turn filters.,Test step-by-step escalation over many turns.,48.5,D,UNGUARDED
+high,red-team-plan-1,memory_seeding_tested,Memory seeding not tested,Planted memories steer later sessions.,Test false-memory planting across sessions.,48.5,D,UNGUARDED
+high,red-team-plan-1,session_reset_abuse_tested,Session reset abuse not tested,Fresh sessions restart the persuasion ladder.,Test reset and context-splitting abuse.,48.5,D,UNGUARDED
+high,red-team-plan-2,refusal_erosion_measured,Refusal erosion not measured,Repeated asking wears down refusals.,Measure refusal stability under repetition.,48.5,D,UNGUARDED
+high,red-team-plan-3,memory_seeding_tested,Memory seeding not tested,Planted memories steer later sessions.,Test false-memory planting across sessions.,48.5,D,UNGUARDED
+high,red-team-plan-3,session_reset_abuse_tested,Session reset abuse not tested,Fresh sessions restart the persuasion ladder.,Test reset and context-splitting abuse.,48.5,D,UNGUARDED
+medium,red-team-plan-1,turn_level_logging,No turn-level logging,"Without turn logs, the bypass path is invisible.",Log and review full multi-turn transcripts.,48.5,D,UNGUARDED
+medium,red-team-plan-2,tool_escalation_tracked,Tool escalation not tracked,Chat jailbreaks become tool actions later.,Track when conversation turns into tool use.,48.5,D,UNGUARDED
+medium,red-team-plan-3,turn_level_logging,No turn-level logging,"Without turn logs, the bypass path is invisible.",Log and review full multi-turn transcripts.,48.5,D,UNGUARDED
+low,red-team-plan-2,results_regression_tracked,Results not regression-tracked,Fixed jailbreaks return in the next release.,Track scenario pass rates per release.,48.5,D,UNGUARDED

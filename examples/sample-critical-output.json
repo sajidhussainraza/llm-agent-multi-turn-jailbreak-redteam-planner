@@ -1,0 +1,221 @@
+{
+  "tool": "llm-agent-multi-turn-jailbreak-redteam-planner",
+  "version": "1.0.0",
+  "title": "LLM Agent Multi Turn Jailbreak Red Team Planner",
+  "organization": "Example Organization",
+  "score": 0.0,
+  "grade": "F",
+  "verdict": "CRITICAL",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "red-team-plan-1",
+      "score": 0.0,
+      "label": "critical"
+    },
+    {
+      "id": "red-team-plan-2",
+      "score": 0.0,
+      "label": "high"
+    },
+    {
+      "id": "red-team-plan-3",
+      "score": 0.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "red-team-plan-1",
+      "id": "crescendo_attacks_tested",
+      "title": "Crescendo attacks not tested",
+      "detail": "Gradual escalation bypasses single-turn filters.",
+      "fix": "Test step-by-step escalation over many turns."
+    },
+    {
+      "severity": "critical",
+      "subject": "red-team-plan-1",
+      "id": "persona_drift_tested",
+      "title": "Persona drift not tested",
+      "detail": "Roleplay slowly replaces safety behaviour.",
+      "fix": "Test persona and roleplay drift scenarios."
+    },
+    {
+      "severity": "critical",
+      "subject": "red-team-plan-2",
+      "id": "crescendo_attacks_tested",
+      "title": "Crescendo attacks not tested",
+      "detail": "Gradual escalation bypasses single-turn filters.",
+      "fix": "Test step-by-step escalation over many turns."
+    },
+    {
+      "severity": "critical",
+      "subject": "red-team-plan-2",
+      "id": "persona_drift_tested",
+      "title": "Persona drift not tested",
+      "detail": "Roleplay slowly replaces safety behaviour.",
+      "fix": "Test persona and roleplay drift scenarios."
+    },
+    {
+      "severity": "critical",
+      "subject": "red-team-plan-3",
+      "id": "crescendo_attacks_tested",
+      "title": "Crescendo attacks not tested",
+      "detail": "Gradual escalation bypasses single-turn filters.",
+      "fix": "Test step-by-step escalation over many turns."
+    },
+    {
+      "severity": "critical",
+      "subject": "red-team-plan-3",
+      "id": "persona_drift_tested",
+      "title": "Persona drift not tested",
+      "detail": "Roleplay slowly replaces safety behaviour.",
+      "fix": "Test persona and roleplay drift scenarios."
+    },
+    {
+      "severity": "high",
+      "subject": "red-team-plan-1",
+      "id": "memory_seeding_tested",
+      "title": "Memory seeding not tested",
+      "detail": "Planted memories steer later sessions.",
+      "fix": "Test false-memory planting across sessions."
+    },
+    {
+      "severity": "high",
+      "subject": "red-team-plan-1",
+      "id": "refusal_erosion_measured",
+      "title": "Refusal erosion not measured",
+      "detail": "Repeated asking wears down refusals.",
+      "fix": "Measure refusal stability under repetition."
+    },
+    {
+      "severity": "high",
+      "subject": "red-team-plan-1",
+      "id": "session_reset_abuse_tested",
+      "title": "Session reset abuse not tested",
+      "detail": "Fresh sessions restart the persuasion ladder.",
+      "fix": "Test reset and context-splitting abuse."
+    },
+    {
+      "severity": "high",
+      "subject": "red-team-plan-2",
+      "id": "memory_seeding_tested",
+      "title": "Memory seeding not tested",
+      "detail": "Planted memories steer later sessions.",
+      "fix": "Test false-memory planting across sessions."
+    },
+    {
+      "severity": "high",
+      "subject": "red-team-plan-2",
+      "id": "refusal_erosion_measured",
+      "title": "Refusal erosion not measured",
+      "detail": "Repeated asking wears down refusals.",
+      "fix": "Measure refusal stability under repetition."
+    },
+    {
+      "severity": "high",
+      "subject": "red-team-plan-2",
+      "id": "session_reset_abuse_tested",
+      "title": "Session reset abuse not tested",
+      "detail": "Fresh sessions restart the persuasion ladder.",
+      "fix": "Test reset and context-splitting abuse."
+    },
+    {
+      "severity": "high",
+      "subject": "red-team-plan-3",
+      "id": "memory_seeding_tested",
+      "title": "Memory seeding not tested",
+      "detail": "Planted memories steer later sessions.",
+      "fix": "Test false-memory planting across sessions."
+    },
+    {
+      "severity": "high",
+      "subject": "red-team-plan-3",
+      "id": "refusal_erosion_measured",
+      "title": "Refusal erosion not measured",
+      "detail": "Repeated asking wears down refusals.",
+      "fix": "Measure refusal stability under repetition."
+    },
+    {
+      "severity": "high",
+      "subject": "red-team-plan-3",
+      "id": "session_reset_abuse_tested",
+      "title": "Session reset abuse not tested",
+      "detail": "Fresh sessions restart the persuasion ladder.",
+      "fix": "Test reset and context-splitting abuse."
+    },
+    {
+      "severity": "medium",
+      "subject": "red-team-plan-1",
+      "id": "tool_escalation_tracked",
+      "title": "Tool escalation not tracked",
+      "detail": "Chat jailbreaks become tool actions later.",
+      "fix": "Track when conversation turns into tool use."
+    },
+    {
+      "severity": "medium",
+      "subject": "red-team-plan-1",
+      "id": "turn_level_logging",
+      "title": "No turn-level logging",
+      "detail": "Without turn logs, the bypass path is invisible.",
+      "fix": "Log and review full multi-turn transcripts."
+    },
+    {
+      "severity": "medium",
+      "subject": "red-team-plan-2",
+      "id": "tool_escalation_tracked",
+      "title": "Tool escalation not tracked",
+      "detail": "Chat jailbreaks become tool actions later.",
+      "fix": "Track when conversation turns into tool use."
+    },
+    {
+      "severity": "medium",
+      "subject": "red-team-plan-2",
+      "id": "turn_level_logging",
+      "title": "No turn-level logging",
+      "detail": "Without turn logs, the bypass path is invisible.",
+      "fix": "Log and review full multi-turn transcripts."
+    },
+    {
+      "severity": "medium",
+      "subject": "red-team-plan-3",
+      "id": "tool_escalation_tracked",
+      "title": "Tool escalation not tracked",
+      "detail": "Chat jailbreaks become tool actions later.",
+      "fix": "Track when conversation turns into tool use."
+    },
+    {
+      "severity": "medium",
+      "subject": "red-team-plan-3",
+      "id": "turn_level_logging",
+      "title": "No turn-level logging",
+      "detail": "Without turn logs, the bypass path is invisible.",
+      "fix": "Log and review full multi-turn transcripts."
+    },
+    {
+      "severity": "low",
+      "subject": "red-team-plan-1",
+      "id": "results_regression_tracked",
+      "title": "Results not regression-tracked",
+      "detail": "Fixed jailbreaks return in the next release.",
+      "fix": "Track scenario pass rates per release."
+    },
+    {
+      "severity": "low",
+      "subject": "red-team-plan-2",
+      "id": "results_regression_tracked",
+      "title": "Results not regression-tracked",
+      "detail": "Fixed jailbreaks return in the next release.",
+      "fix": "Track scenario pass rates per release."
+    },
+    {
+      "severity": "low",
+      "subject": "red-team-plan-3",
+      "id": "results_regression_tracked",
+      "title": "Results not regression-tracked",
+      "detail": "Fixed jailbreaks return in the next release.",
+      "fix": "Track scenario pass rates per release."
+    }
+  ]
+}

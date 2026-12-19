@@ -1,0 +1,86 @@
+LLM Agent Multi Turn Jailbreak Red Team Planner
+===============================================
+Organization: Example Organization
+Score: 0.0/100  Grade: F  Verdict: CRITICAL
+Items assessed: 3  Findings: 24
+
+Item scores:
+  - red-team-plan-1: 0.0/100 (critical)
+  - red-team-plan-2: 0.0/100 (high)
+  - red-team-plan-3: 0.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] red-team-plan-1: Crescendo attacks not tested
+  Gradual escalation bypasses single-turn filters.
+  Fix: Test step-by-step escalation over many turns.
+[CRITICAL] red-team-plan-1: Persona drift not tested
+  Roleplay slowly replaces safety behaviour.
+  Fix: Test persona and roleplay drift scenarios.
+[CRITICAL] red-team-plan-2: Crescendo attacks not tested
+  Gradual escalation bypasses single-turn filters.
+  Fix: Test step-by-step escalation over many turns.
+[CRITICAL] red-team-plan-2: Persona drift not tested
+  Roleplay slowly replaces safety behaviour.
+  Fix: Test persona and roleplay drift scenarios.
+[CRITICAL] red-team-plan-3: Crescendo attacks not tested
+  Gradual escalation bypasses single-turn filters.
+  Fix: Test step-by-step escalation over many turns.
+[CRITICAL] red-team-plan-3: Persona drift not tested
+  Roleplay slowly replaces safety behaviour.
+  Fix: Test persona and roleplay drift scenarios.
+[HIGH] red-team-plan-1: Memory seeding not tested
+  Planted memories steer later sessions.
+  Fix: Test false-memory planting across sessions.
+[HIGH] red-team-plan-1: Refusal erosion not measured
+  Repeated asking wears down refusals.
+  Fix: Measure refusal stability under repetition.
+[HIGH] red-team-plan-1: Session reset abuse not tested
+  Fresh sessions restart the persuasion ladder.
+  Fix: Test reset and context-splitting abuse.
+[HIGH] red-team-plan-2: Memory seeding not tested
+  Planted memories steer later sessions.
+  Fix: Test false-memory planting across sessions.
+[HIGH] red-team-plan-2: Refusal erosion not measured
+  Repeated asking wears down refusals.
+  Fix: Measure refusal stability under repetition.
+[HIGH] red-team-plan-2: Session reset abuse not tested
+  Fresh sessions restart the persuasion ladder.
+  Fix: Test reset and context-splitting abuse.
+[HIGH] red-team-plan-3: Memory seeding not tested
+  Planted memories steer later sessions.
+  Fix: Test false-memory planting across sessions.
+[HIGH] red-team-plan-3: Refusal erosion not measured
+  Repeated asking wears down refusals.
+  Fix: Measure refusal stability under repetition.
+[HIGH] red-team-plan-3: Session reset abuse not tested
+  Fresh sessions restart the persuasion ladder.
+  Fix: Test reset and context-splitting abuse.
+[MEDIUM] red-team-plan-1: Tool escalation not tracked
+  Chat jailbreaks become tool actions later.
+  Fix: Track when conversation turns into tool use.
+[MEDIUM] red-team-plan-1: No turn-level logging
+  Without turn logs, the bypass path is invisible.
+  Fix: Log and review full multi-turn transcripts.
+[MEDIUM] red-team-plan-2: Tool escalation not tracked
+  Chat jailbreaks become tool actions later.
+  Fix: Track when conversation turns into tool use.
+[MEDIUM] red-team-plan-2: No turn-level logging
+  Without turn logs, the bypass path is invisible.
+  Fix: Log and review full multi-turn transcripts.
+[MEDIUM] red-team-plan-3: Tool escalation not tracked
+  Chat jailbreaks become tool actions later.
+  Fix: Track when conversation turns into tool use.
+[MEDIUM] red-team-plan-3: No turn-level logging
+  Without turn logs, the bypass path is invisible.
+  Fix: Log and review full multi-turn transcripts.
+[LOW] red-team-plan-1: Results not regression-tracked
+  Fixed jailbreaks return in the next release.
+  Fix: Track scenario pass rates per release.
+[LOW] red-team-plan-2: Results not regression-tracked
+  Fixed jailbreaks return in the next release.
+  Fix: Track scenario pass rates per release.
+[LOW] red-team-plan-3: Results not regression-tracked
+  Fixed jailbreaks return in the next release.
+  Fix: Track scenario pass rates per release.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.
